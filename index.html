@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The HTML Pizza Company</title>
+</head>
+<body>
+    <header>
+        <h1>The HTML Pizza Company</h1>
+<!-- Pizza Image -->
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300" alt="Delicious cheese pizza" width="300">
+    </header>
+    
+    <main>
+        <h2>Order Your Pizza</h2>
+<form action="#" method="post">
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+        
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+        <br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+    </fieldset>
+    
+    <!-- Pizza Selection Section -->
+<fieldset>
+    <legend>Pizza Details</legend>
+    
+    <label for="pizza-count">Number of Pizzas:</label>
+    <input type="number" id="pizza-count" name="pizza-count" min="1" max="10" value="1">
+    <br><br>
+    
+    <label>Size:</label>
+    <input type="radio" id="small" name="size" value="small" checked>
+    <label for="small">Small (6 slices)</label>
+    
+    <input type="radio" id="medium" name="size" value="medium">
+    <label for="medium">Medium (8 slices)</label>
+    
+    <input type="radio" id="large" name="size" value="large">
+    <label for="large">Large (12 slices)</label>
+    <br><br>
+    
+    <label>Shape:</label>
+    <input type="radio" id="round" name="shape" value="round" checked>
+    <label for="round">Round</label>
+    
+    <input type="radio" id="square" name="shape" value="square">
+    <label for="square">Square</label>
+
+<br><br>
+
+<label>Crust Type:</label>
+<select id="crust" name="crust">
+    <option value="thin">Thin Crust</option>
+    <option value="thick">Thick Crust</option>
+    <option value="deep-dish">Deep Dish</option>
+    <option value="stuffed">Stuffed Crust</option>
+</select>
+<br><br>
+
+<label>Toppings:</label><br>
+<input type="checkbox" id="cheese" name="toppings" value="cheese">
+<label for="cheese">Extra Cheese</label><br>
+
+<input type="checkbox" id="pepperoni" name="toppings" value="pepperoni">
+<label for="pepperoni">Pepperoni</label><br>
+
+<input type="checkbox" id="mushrooms" name="toppings" value="mushrooms">
+<label for="mushrooms">Mushrooms</label><br>
+
+<input type="checkbox" id="peppers" name="toppings" value="peppers">
+<label for="peppers">Bell Peppers</label><br>
+
+<input type="checkbox" id="onions" name="toppings" value="onions">
+<label for="onions">Onions</label>
+</fieldset>
+<!-- Delivery Method -->
+<fieldset>
+    <legend>Delivery Options</legend>
+    
+    <label>Order Type:</label>
+    <input type="radio" id="delivery" name="order-type" value="delivery">
+    <label for="delivery">Delivery</label>
+    
+    <input type="radio" id="takeout" name="order-type" value="takeout" checked>
+    <label for="takeout">Takeout</label>
+    
+    <input type="radio" id="dinein" name="order-type" value="dinein">
+    <label for="dinein">Eat In</label>
+    <br><br>
+    
+    <label for="address">Delivery Address (if delivery):</label><br>
+    <textarea id="address" name="address" rows="3" cols="40" placeholder="Enter your full address..."></textarea>
+</fieldset>
+
+<!-- Special Instructions -->
+<fieldset>
+    <legend>Special Instructions</legend>
+    <label for="instructions">Additional Notes:</label><br>
+    <textarea id="instructions" name="instructions" rows="4" cols="40" placeholder="Any special requests or allergies..."></textarea>
+</fieldset>
+
+<!-- Submit Buttons -->
+<div>
+    <input type="submit" value="Place Order">
+    <input type="reset" value="Reset Form">
+</div>
+</form>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 The HTML Pizza Company</p>
+    </footer>
+</body>
+</html>
